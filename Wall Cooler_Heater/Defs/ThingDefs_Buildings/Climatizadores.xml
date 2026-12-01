@@ -1,0 +1,128 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <!-- Aquecedor: preso na face de uma parede, ocupa o piso à frente dela -->
+  <ThingDef ParentName="BuildingBase">
+    <defName>CdP_AquecedorDeParede</defName>
+    <label>wall heater</label>
+    <description>An electric coil heater mounted on a wall. Warms the room to the chosen temperature without taking up floor space. Rotate it so it faces the wall.</description>
+    <thingClass>ClimatizadoresDeParede.Building_AquecedorParede</thingClass>
+    <drawerType>RealtimeOnly</drawerType>
+    <graphicData>
+      <texPath>ClimaParede/Aquecedor</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+      <drawSize>(1,1)</drawSize>
+      <drawOffsetNorth>(0,0,0.65)</drawOffsetNorth>
+      <drawOffsetSouth>(0,0,-0.55)</drawOffsetSouth>
+      <drawOffsetEast>(0.45,0,0)</drawOffsetEast>
+      <drawOffsetWest>(-0.45,0,0)</drawOffsetWest>
+    </graphicData>
+    <uiIconPath>ClimaParede/Aquecedor_icone</uiIconPath>
+    <defaultPlacingRot>North</defaultPlacingRot>
+    <altitudeLayer>BuildingOnTop</altitudeLayer>
+    <passability>PassThroughOnly</passability>
+    <fillPercent>0.2</fillPercent>
+    <tickerType>Rare</tickerType>
+    <statBases>
+      <MaxHitPoints>100</MaxHitPoints>
+      <WorkToBuild>1200</WorkToBuild>
+      <Mass>7</Mass>
+      <Flammability>0.5</Flammability>
+    </statBases>
+    <costList>
+      <Steel>60</Steel>
+      <ComponentIndustrial>1</ComponentIndustrial>
+    </costList>
+    <building>
+      <isEdifice>false</isEdifice>
+      <isAttachment>true</isAttachment>
+      <destroySound>BuildingDestroyed_Metal_Small</destroySound>
+    </building>
+    <comps>
+      <li Class="CompProperties_Power">
+        <compClass>CompPowerTrader</compClass>
+        <basePowerConsumption>175</basePowerConsumption>
+      </li>
+      <li Class="CompProperties_TempControl">
+        <energyPerSecond>21</energyPerSecond>
+        <defaultTargetTemperature>21</defaultTargetTemperature>
+      </li>
+      <li Class="CompProperties_Flickable"/>
+      <li Class="CompProperties_Breakdownable"/>
+    </comps>
+    <placeWorkers>
+      <li>Placeworker_AttachedToWall</li>
+    </placeWorkers>
+    <designationCategory>Temperature</designationCategory>
+    <researchPrerequisites>
+      <li>Electricity</li>
+    </researchPrerequisites>
+    <minifiedDef>MinifiedThing</minifiedDef>
+    <thingCategories>
+      <li>BuildingsMisc</li>
+    </thingCategories>
+  </ThingDef>
+
+  <!-- Resfriador: preso na face da parede. Refrigeração do Building_Heater (energia negativa) + ventoinha animada -->
+  <ThingDef ParentName="BuildingBase">
+    <defName>CdP_ResfriadorDeParede</defName>
+    <label>wall air conditioner</label>
+    <description>An electric air conditioner mounted on a wall. Cools the room to the chosen temperature without taking up floor space. Rotate it so it faces the wall.</description>
+    <thingClass>ClimatizadoresDeParede.Building_ResfriadorParede</thingClass>
+    <drawerType>RealtimeOnly</drawerType>
+    <graphicData>
+      <texPath>ClimaParede/Resfriador</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+      <drawSize>(1,1)</drawSize>
+      <drawOffsetNorth>(0,0,0.65)</drawOffsetNorth>
+      <drawOffsetSouth>(0,0,-0.55)</drawOffsetSouth>
+      <drawOffsetEast>(0.4,0,0)</drawOffsetEast>
+      <drawOffsetWest>(-0.4,0,0)</drawOffsetWest>
+    </graphicData>
+    <uiIconPath>ClimaParede/Resfriador_icone</uiIconPath>
+    <defaultPlacingRot>North</defaultPlacingRot>
+    <altitudeLayer>BuildingOnTop</altitudeLayer>
+    <passability>PassThroughOnly</passability>
+    <fillPercent>0.2</fillPercent>
+    <tickerType>Rare</tickerType>
+    <statBases>
+      <MaxHitPoints>150</MaxHitPoints>
+      <WorkToBuild>1600</WorkToBuild>
+      <Mass>20</Mass>
+      <Flammability>0.5</Flammability>
+    </statBases>
+    <costList>
+      <Steel>90</Steel>
+      <ComponentIndustrial>3</ComponentIndustrial>
+    </costList>
+    <building>
+      <isEdifice>false</isEdifice>
+      <isAttachment>true</isAttachment>
+      <destroySound>BuildingDestroyed_Metal_Small</destroySound>
+    </building>
+    <comps>
+      <li Class="CompProperties_Power">
+        <compClass>CompPowerTrader</compClass>
+        <basePowerConsumption>200</basePowerConsumption>
+      </li>
+      <li Class="CompProperties_TempControl">
+        <energyPerSecond>-21</energyPerSecond>
+        <defaultTargetTemperature>21</defaultTargetTemperature>
+      </li>
+      <li Class="CompProperties_Flickable"/>
+      <li Class="CompProperties_Breakdownable"/>
+    </comps>
+    <placeWorkers>
+      <li>Placeworker_AttachedToWall</li>
+    </placeWorkers>
+    <designationCategory>Temperature</designationCategory>
+    <researchPrerequisites>
+      <li>AirConditioning</li>
+    </researchPrerequisites>
+    <minifiedDef>MinifiedThing</minifiedDef>
+    <thingCategories>
+      <li>BuildingsMisc</li>
+    </thingCategories>
+  </ThingDef>
+
+</Defs>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <CdP_AquecedorDeParede.label>wall heater</CdP_AquecedorDeParede.label>
+  <CdP_AquecedorDeParede.description>An electric coil heater mounted on a wall. Warms the room to the chosen temperature without taking up floor space. Rotate it so it faces the wall.</CdP_AquecedorDeParede.description>
+  <CdP_ResfriadorDeParede.label>wall air conditioner</CdP_ResfriadorDeParede.label>
+  <CdP_ResfriadorDeParede.description>An electric air conditioner mounted on a wall. Cools the room to the chosen temperature without taking up floor space. Rotate it so it faces the wall.</CdP_ResfriadorDeParede.description>
+</LanguageData>

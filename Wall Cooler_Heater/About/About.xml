@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ModMetaData>
+  <name>Wall Heaters and Air Conditioners / Climatizadores de Parede</name>
+  <author>XxgabrielxXkun</author>
+  <packageId>XxgabrielxXkun.climatizadoresdeparede</packageId>
+  <supportedVersions>
+    <li>1.7</li>
+  </supportedVersions>
+  <description>[EN]
+
+Adds a wall-mounted heater (orange coil) and a wall-mounted air conditioner (blue grille with animated fan). Both are in the Temperature tab.\n\n[PT]
+
+Adiciona um aquecedor de parede (serpentina laranja) e um refrigerador de parede (grades azuis, com ventoinha animada). Ambos ficam na aba Temperatura.</description>
+</ModMetaData>

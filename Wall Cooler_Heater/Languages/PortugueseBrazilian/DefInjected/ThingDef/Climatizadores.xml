@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <CdP_AquecedorDeParede.label>aquecedor de parede</CdP_AquecedorDeParede.label>
+  <CdP_AquecedorDeParede.description>Um aquecedor elétrico com serpentina, preso à parede. Aquece o cômodo até a temperatura escolhida sem ocupar espaço no chão. Gire a peça para que ela aponte para a parede.</CdP_AquecedorDeParede.description>
+  <CdP_ResfriadorDeParede.label>refrigerador de parede</CdP_ResfriadorDeParede.label>
+  <CdP_ResfriadorDeParede.description>Um refrigerador elétrico preso à parede. Resfria o cômodo até a temperatura escolhida sem ocupar espaço no chão. Gire a peça para que ela aponte para a parede.</CdP_ResfriadorDeParede.description>
+</LanguageData>
